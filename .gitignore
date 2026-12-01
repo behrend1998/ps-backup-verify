@@ -1,0 +1,9 @@
+# Generierte Backups & Manifeste
+reports/
+*.zip
+*.sha256.json
+
+# OS & Editor
+Thumbs.db
+.vscode/
+*.log

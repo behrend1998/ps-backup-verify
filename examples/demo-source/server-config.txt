@@ -1,0 +1,4 @@
+# Beispiel-Konfiguration (Demo-Daten für ps-backup-verify)
+ServerName=DC01.corp.local
+BackupPolicy=3-2-1-Rule
+RetentionDays=14
