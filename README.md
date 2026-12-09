@@ -11,13 +11,13 @@ Ein leichtgewichtiges **PowerShell-Werkzeug für Datensicherung & Wiederherstell
 
 ---
 
-## Features
+## Funktionen
 
 * **Automatisierte ZIP-Sicherung:** Erstellt zeitgestempelte Archive (`Backup_<Quelle>_yyyyMMdd_HHmmss.zip`).
-* **SHA-256-Manifest:** Berechnet für das Archiv sowie jede enthaltene Datei den SHA-256-Hash (`.sha256.json`).
-* **Echter Restore-Test (`-VerifyRestore`):** Entpackt das erstellte Backup testweise in ein temporäres Verzeichnis, vergleicht alle SHA-256-Hashes mit dem Original und räumt das Temp-Verzeichnis anschließend sauber wieder auf.
-* **Retention-Management (`-RetentionDays`):** Entfernt automatisch veraltete Backups nach konfigurierbarer Aufbewahrungsfrist.
-* **`-WhatIf`-Unterstützung (`SupportsShouldProcess`):** Sichere Simulation vor produktivem Einsatz.
+* **SHA-256-Prüfsummenverzeichnis:** Berechnet für das Archiv sowie jede enthaltene Datei den SHA-256-Prüfwert (`.sha256.json`).
+* **Echter Wiederherstellungstest (`-VerifyRestore`):** Entpackt die erstellte Datensicherung testweise in ein temporäres Verzeichnis, vergleicht alle SHA-256-Prüfwerte mit dem Original und räumt das temporäre Verzeichnis anschließend sauber wieder auf.
+* **Aufbewahrungsfrist (`-RetentionDays`):** Entfernt automatisch veraltete Datensicherungen nach Ablauf der eingestellten Aufbewahrungsfrist.
+* **`-WhatIf`-Unterstützung (`SupportsShouldProcess`):** Sichere Simulation vor dem eigentlichen Einsatz.
 
 ---
 
@@ -25,10 +25,10 @@ Ein leichtgewichtiges **PowerShell-Werkzeug für Datensicherung & Wiederherstell
 
 ```mermaid
 flowchart LR
-    A["Quellordner"] --> B["SHA-256 Hashes<br/>berechnen"]
-    B --> C["ZIP-Archiv &<br/>Manifest erstellen"]
-    C --> D["Restore-Test<br/>(Temp entpacken + Hash-Check)"]
-    D --> E["Retention-Check<br/>(alte Backups bereinigen)"]
+    A["Quellordner"] --> B["SHA-256 Prüfwerte<br/>berechnen"]
+    B --> C["ZIP-Archiv &<br/>Prüfsummen erstellen"]
+    C --> D["Wiederherstellungstest<br/>(Temp entpacken + Prüfwert-Abgleich)"]
+    D --> E["Aufbewahrungsfrist<br/>(alte Sicherungen bereinigen)"]
 ```
 
 ---
