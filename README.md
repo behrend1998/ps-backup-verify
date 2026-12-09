@@ -47,5 +47,4 @@ flowchart LR
 
 ## Autor
 
-**Jan Behrend** – Angehender Fachinformatiker für Systemintegration (FISI)  
-Fokus: Windows-Administration, Endpoint-Security, NIS-2-Compliance & PowerShell-Automatisierung.
+**Jan Behrend** – [github.com/behrend1998](https://github.com/behrend1998)
