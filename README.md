@@ -5,9 +5,9 @@
 ![Security](https://img.shields.io/badge/Integrity-SHA--256%20Verified-10b981)
 ![License](https://img.shields.io/badge/License-MIT-22c55e)
 
-Ein leichtgewichtiges **PowerShell-Backup- & Restore-Verification-Tool** nach der **3-2-1-Backup-Regel** und **NIS-2 Art. 21 Abs. 2 lit. c** (*Aufrechterhaltung des Betriebs & Backup-Management*).
+Ein leichtgewichtiges **PowerShell-Werkzeug für Datensicherung & Wiederherstellungstests** – orientiert an der **3-2-1-Regel**, dem **BSI-Standard 200-4 (BCM)**, dem IT-Grundschutz-Baustein **`CON.3` (Datensicherungskonzept)** sowie **NIS-2 Art. 21 Abs. 2 lit. c**.
 
-> *„Ein ungetestetes Backup ist kein Backup.“* – Dieses Skript erstellt nicht nur komprimierte Archive, sondern verifiziert jede einzelne Datei über **SHA-256-Prüfsummen** in einem automatisierten Restore-Test.
+> *„Eine ungetestete Datensicherung ist keine Datensicherung.“* – Ich habe dieses Skript gebaut, weil Verlässlichkeit und **Integrität** im Notfall entscheidend sind: Es erstellt nicht nur Archive, sondern verifiziert jede einzelne Datei über **SHA-256-Integritätsprüfungen** in einem automatisierten **Wiederherstellungstest** und bereinigt veraltete Sicherungen nach der definierten **Aufbewahrungsfrist**.
 
 ---
 
